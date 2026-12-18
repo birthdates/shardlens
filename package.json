@@ -1,0 +1,42 @@
+{
+  "name": "shardlens",
+  "version": "1.0.0",
+  "description": "Interactive consistent hashing, rendezvous hashing, jump hash, and distributed shard rebalancing workbench & CLI.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "shardlens": "./dist-cli/cli.js"
+  },
+  "exports": {
+    ".": "./dist-cli/core/index.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.cli.json",
+    "build:ui": "vite build",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "node dist-cli/cli.js",
+    "previews": "node scripts/generate-previews.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
